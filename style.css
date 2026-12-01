@@ -82,7 +82,7 @@ button:focus-visible,summary:focus-visible{outline:2px solid var(--orange);outli
 .tools button:hover{background:var(--steel);color:#fff}
 
 /* Input matriks (dengan kurung matriks) */
-.mgrid{display:grid;gap:5px;overflow:auto;padding:10px 12px 12px;max-height:520px;
+.mgrid{display:grid;gap:5px;overflow:auto;padding:10px 12px 12px;max-height:560px;
   border-left:3px solid var(--steel);border-right:3px solid var(--steel);width:fit-content;max-width:100%}
 .mgrid input{width:58px;text-align:center;padding:8px 2px}
 .mbig p{font:12px var(--mono);color:#8a4300;background:#fff1e3;border-left:4px solid var(--orange);padding:8px 12px;margin-bottom:10px}
@@ -92,6 +92,17 @@ button:focus-visible,summary:focus-visible{outline:2px solid var(--orange);outli
 table.mt{border-collapse:collapse;font:13px var(--mono)}
 .mt td{padding:6px 12px;text-align:right;white-space:nowrap;border:1px solid var(--line)}
 .mt tr:nth-child(even) td{background:#f1f4f7}
+
+/* Tampilan hasil besar (virtual scroll) */
+.tscroll{max-height:560px}
+.vwrap{position:relative;overflow:auto;max-width:100%;border:2px solid var(--steel);background:#fff}
+.vspacer{pointer-events:none}
+.vtable{position:absolute;top:0;left:0;table-layout:fixed}
+.vtable td{width:100px;height:30px;padding:0 10px;box-sizing:border-box;overflow:hidden;text-overflow:ellipsis}
+.vinfo{font:12px var(--mono);color:var(--muted);margin-bottom:8px}
+.dl-btn{display:block;margin-bottom:8px;background:var(--paper);border:1.5px solid var(--steel2);color:var(--steel);
+  padding:5px 14px;font:600 12px var(--mono);cursor:pointer;transition:.15s}
+.dl-btn:hover{background:var(--steel);color:#fff}
 
 /* Kontrol */
 .control-panel{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin-top:20px}
